@@ -78,7 +78,9 @@ desc.ChoiceParam(
             uid=[0],
         ),
 ```
+
 **String**
+
         `desc.StringParam(`
             `name='depthMapExp',`
             `label='Depth Mask Expression',`
