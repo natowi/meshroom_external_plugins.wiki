@@ -78,6 +78,14 @@ desc.ChoiceParam(
             uid=[0],
         ),
 ```
+**String**
+        `desc.StringParam(`
+            `name='depthMapExp',`
+            `label='Depth Mask Expression',`
+            `description='''Depth Mask Expression, like "{inputFolder}/{stem}-depth.{ext}".''',`
+            `value='',`
+            `uid=[0],`
+        `),`
 
 **Checkbox** (Boolean)
 
