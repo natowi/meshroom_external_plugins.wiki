@@ -3,6 +3,8 @@ How to build Alicevision and Meshroom on Windows
 There is an official build readme, but it is confusing for those who don´t compile software every day. So I will provide one step-by-step working example for building Alicevision and Meshroom for Windows.
 (This is one of many possible workflows)
 
+Note: pyside2 on windows might cause problems some times (depending on version and python version)
+
 # Alicevision
 
 Requires vcpkg and Visual Studio 2017
