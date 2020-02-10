@@ -1,6 +1,7 @@
 How to build Alicevision and Meshroom on Windows
 
 There is an official build readme, but it is confusing for those who don´t compile software every day. So I will provide one step-by-step working example for building Alicevision and Meshroom for Windows.
+(This is one of many possible workflows)
 
 # Alicevision
 
@@ -58,13 +59,16 @@ pip install -r requirements.txt -r dev_requirements.txt --timeout 45
 Build Meshroom UI
 
 python setup.py build
-qmlAlembic
+
+# qmlAlembic
 
 https://github.com/alicevision/qmlAlembic
-QtOIIO
+
+# QtOIIO
 
 https://github.com/alicevision/QtOIIO
-Alicevision + Meshroom
+
+# Alicevision + Meshroom
 
 Create new Meshroom for final build
 
