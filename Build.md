@@ -7,7 +7,7 @@ Note: pyside2 on windows might cause problems some times (depending on version a
 
 # Alicevision
 
-Requires vcpkg and Visual Studio 2017
+Requires vcpkg and Visual Studio 2017 (run x64 Native Tools Command Prompt for VS 2017)
 
 (WIP)
 
@@ -69,6 +69,12 @@ https://github.com/alicevision/qmlAlembic
 # QtOIIO
 
 https://github.com/alicevision/QtOIIO
+
+https://github.com/alicevision/QtOIIO/blob/develop/INSTALL.md
+
+# QtAliceVision
+
+https://github.com/alicevision/QtAliceVision
 
 # Alicevision + Meshroom
 
