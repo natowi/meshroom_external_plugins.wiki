@@ -9,7 +9,7 @@ Plugin Manager [draft]
 
 
 
-Python 3 draft
+Python 3 draft (or use PySide2)
 
 import urllib.request
 
