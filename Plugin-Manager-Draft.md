@@ -6,3 +6,17 @@ Plugin Manager [draft]
 - New GUI menu entry "Plugins"
 
 - host production ready plugins in a dedicated location
+
+
+
+Python 3 draft
+
+import urllib.request
+
+url = "https://raw.githubusercontent.com/natowi/meshroom_external_plugins/master/InstantMeshes.py"
+
+print ("downloading")
+
+filename, headers = urllib.request.urlretrieve(url, filename="lib\meshroom\nodes\aliceVision")
+
+print ("download complete!")
