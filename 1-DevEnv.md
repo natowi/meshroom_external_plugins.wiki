@@ -15,8 +15,7 @@ Note: using pre-compiled alicevision and qtplugins does work, but some features 
 - Meshroom nodes are located in meshroom\nodes\aliceVision
 
 
---
-How to use the plugins in a dev-environment:
+# How to use the plugins in a dev-environment:
 
     download the meshroom repository zip from https://github.com/alicevision/meshroom/
     install requirements: (cli-> navigate in meshroom-develop folder) ´´pip install -r requirements.txt´´
