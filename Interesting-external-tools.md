@@ -29,5 +29,11 @@ https://github.com/prideout/aobaker
 
 https://github.com/orangeduck/Python-xNormal
 
+# mmgtools
+
+http://www.mmgtools.org/
+http://www.mmgtools.org/mmg-remesher-try-mmg/mmg-remesher-options
+https://github.com/MmgTools/mmg
+
 
 
