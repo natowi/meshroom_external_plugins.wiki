@@ -1,0 +1,33 @@
+# The following tools might be interesting to implement as Meshroom nodes
+
+# MeshFix
+
+Converts a raw digitized polygon mesh to a clean mesh where all the occurrences of a specific set of "defects" are corrected. Holes, self-intersections, degenerate and non-manifold elements are all replaced with valid configurations.
+https://github.com/MarcoAttene/MeshFix-V2.1
+
+# SSMVtex
+
+A seamless, static, multi-view texturing system for 3D meshes
+https://github.com/rafapages/SSMVtex
+
+# libigl
+
+A simple C++ geometry processing library
+https://github.com/libigl/libigl
+
+# dpo-meshsmith
+
+Mesh conversion tool including glTF/GLB support with Draco mesh compression
+https://github.com/Smithsonian/dpo-meshsmith
+
+# aobaker
+
+ambient occlusion baking tool
+https://github.com/prideout/aobaker
+
+# xNormal 
+
+https://github.com/orangeduck/Python-xNormal
+
+
+
