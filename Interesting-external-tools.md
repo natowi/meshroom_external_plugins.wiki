@@ -33,6 +33,8 @@ https://github.com/libigl/libigl
 Mesh conversion tool including glTF/GLB support with Draco mesh compression
 https://github.com/Smithsonian/dpo-meshsmith
 
+https://github.com/natowi/meshroom_external_plugins/blob/master/MeshFileConversion
+
 # aobaker
 
 ambient occlusion baking tool
