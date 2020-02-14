@@ -1,5 +1,7 @@
 # The following tools might be interesting to implement as Meshroom nodes
 
+https://github.com/natowi/meshroom_external_plugins/projects/1
+
 # MeshFix
 
 Converts a raw digitized polygon mesh to a clean mesh where all the occurrences of a specific set of "defects" are corrected. Holes, self-intersections, degenerate and non-manifold elements are all replaced with valid configurations.
