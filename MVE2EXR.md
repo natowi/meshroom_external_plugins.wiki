@@ -14,3 +14,12 @@ What follows is binary signed 32-bit integers for **width, height** and **channe
 The type corresponds to the mve::ImageType enum. 
 
 Then the binary image data follows.
+
+
+---
+
+A demo conversion could be implemented with ImageMagick 
+
+https://superuser.com/questions/294270/how-to-view-raw-binary-data-as-an-image-with-given-width-and-height
+
+https://imagemagick.org/script/formats.php
