@@ -13,6 +13,12 @@ https://github.com/natowi/meshroom_external_plugins/blob/master/MeshFix.py
 
 http://stanford.edu/~jingweih/papers/quadriflow/
 
+# Simplify (Fast-Quadric-Mesh-Simplification) 
+
+https://github.com/sp4cerat/Fast-Quadric-Mesh-Simplification
+
+https://github.com/natowi/meshroom_external_plugins/blob/master/SimplifyMeshFastQuadratic.py
+
 # boundary-first-flattening
 
 https://github.com/GeometryCollective/boundary-first-flattening
