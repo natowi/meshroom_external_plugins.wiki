@@ -58,5 +58,9 @@ http://www.mmgtools.org/
 http://www.mmgtools.org/mmg-remesher-try-mmg/mmg-remesher-options
 https://github.com/MmgTools/mmg
 
+# Harry 
+Mesh compression algorithm
+
+https://github.com/magcks/harry
 
 
