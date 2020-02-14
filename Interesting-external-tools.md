@@ -7,6 +7,8 @@ https://github.com/natowi/meshroom_external_plugins/projects/1
 Converts a raw digitized polygon mesh to a clean mesh where all the occurrences of a specific set of "defects" are corrected. Holes, self-intersections, degenerate and non-manifold elements are all replaced with valid configurations.
 https://github.com/MarcoAttene/MeshFix-V2.1
 
+https://github.com/natowi/meshroom_external_plugins/blob/master/MeshFix.py
+
 # quadriflow
 
 http://stanford.edu/~jingweih/papers/quadriflow/
