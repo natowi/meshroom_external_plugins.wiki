@@ -38,7 +38,7 @@ References on different supported GUI elements for nodes [can be found here](htt
 
 Meshroom default nodes support the following GUI elements:
 
-
+__version__ = "1.1" --> needs to be increased to avoid incompatibility issues
 
 **File**
 
