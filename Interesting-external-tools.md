@@ -64,6 +64,9 @@ Mesh compression algorithm
 https://github.com/magcks/harry
 
 # EGSfM Enhanced Graph Structure from Motion
+
+For large scale reconstruction
+
 https://github.com/AIBluefisher/EGSfM
 
 
