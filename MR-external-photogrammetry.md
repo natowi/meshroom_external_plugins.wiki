@@ -10,6 +10,8 @@ openMVG_main_openMVG2openMVS
 
 # PMVS
 
+Dense Reconstruciton _without CUDA_ requirement. Algorithm is somewhat outdated (released in 2010/11)
+
 http://francemapping.free.fr/Portfolio/Prog3D/PMVS2.html (without cuda)
 
 https://colmap.github.io/tutorial.html#dense-reconstruction
