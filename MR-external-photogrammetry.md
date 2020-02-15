@@ -10,13 +10,19 @@ openMVG_main_openMVG2openMVS
 
 # PMVS
 
-https://github.com/pmoulon/CMVS-PMVS
+http://francemapping.free.fr/Portfolio/Prog3D/PMVS2.html (without cuda)
 http://francemapping.free.fr/Portfolio/Prog3D/CMVS.html
+https://colmap.github.io/tutorial.html#dense-reconstruction
+
+https://github.com/pmoulon/CMVS-PMVS
+
+http://francemapping.free.fr/Portfolio/Prog3D/CMVS.html
+
 https://github.com/qedsoftware/pmvs-gpu
 
 # MVE
 
-requires no cuda but is slower
+requires **no cuda** but is slower
 
 TODO
 
