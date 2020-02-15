@@ -8,7 +8,17 @@ openMVG_main_openMVG2Colmap
 
 openMVG_main_openMVG2openMVS
 
-# PMVS
+
+# MVE
+
+requires **no cuda** but is slower
+
+TODO
+
+mve denserecon -> https://github.com/natowi/meshroom_external_plugins/wiki/MVE2EXR -> MR Meshing
+
+
+# PMVS [experimental]
 
 Dense Reconstruciton _without CUDA_ requirement. Algorithm is somewhat outdated (released in 2010/11)
 
@@ -22,11 +32,5 @@ https://github.com/pmoulon/CMVS-PMVS/tree/master/binariesWin-Linux
 
 https://github.com/qedsoftware/pmvs-gpu (with cuda support, tested with ubuntu only)
 
-# MVE
-
-requires **no cuda** but is slower
-
-TODO
-
-mve denserecon -> https://github.com/natowi/meshroom_external_plugins/wiki/MVE2EXR -> MR Meshing
+Note: I could not get this to work.
 
