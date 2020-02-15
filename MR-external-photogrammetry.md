@@ -14,6 +14,8 @@ Dense Reconstruciton _without CUDA_ requirement. Algorithm is somewhat outdated 
 
 http://francemapping.free.fr/Portfolio/Prog3D/PMVS2.html (without cuda)
 
+https://www.di.ens.fr/pmvs/documentation.html
+
 https://colmap.github.io/tutorial.html#dense-reconstruction
 
 https://github.com/pmoulon/CMVS-PMVS/tree/master/binariesWin-Linux
