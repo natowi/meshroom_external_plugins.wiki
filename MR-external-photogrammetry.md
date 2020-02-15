@@ -16,3 +16,7 @@ https://github.com/qedsoftware/pmvs-gpu
 
 requires no cuda but is slower
 
+TODO
+
+mve denserecon -> https://github.com/natowi/meshroom_external_plugins/wiki/MVE2EXR -> MR Meshing
+
