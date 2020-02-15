@@ -11,14 +11,12 @@ openMVG_main_openMVG2openMVS
 # PMVS
 
 http://francemapping.free.fr/Portfolio/Prog3D/PMVS2.html (without cuda)
-http://francemapping.free.fr/Portfolio/Prog3D/CMVS.html
+
 https://colmap.github.io/tutorial.html#dense-reconstruction
 
-https://github.com/pmoulon/CMVS-PMVS
+https://github.com/pmoulon/CMVS-PMVS/tree/master/binariesWin-Linux
 
-http://francemapping.free.fr/Portfolio/Prog3D/CMVS.html
-
-https://github.com/qedsoftware/pmvs-gpu
+https://github.com/qedsoftware/pmvs-gpu (with cuda support, tested with ubuntu only)
 
 # MVE
 
