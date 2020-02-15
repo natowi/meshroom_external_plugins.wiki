@@ -149,7 +149,23 @@ desc.ListAttribute(
         ),
 ```
 
+**DynamicNodeSize**
 
+` size = desc.DynamicNodeSize('inputFiles')`
+`     inputs = [`
+`         desc.ListAttribute(`
+`             elementDesc=desc.File(`
+`                 name="input",`
+`                 label="Input",`
+`                 description="",`
+`                 value="",`
+`                 uid=[0],`
+`             ),`
+`             name="inputFiles",`
+`             label="Input Files",`
+`             description="Input Files to publish.",`
+`             group="",`
+`         ),`
 
 
 
