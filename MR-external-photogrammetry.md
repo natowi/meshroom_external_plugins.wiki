@@ -11,3 +11,8 @@ openMVG_main_openMVG2openMVS
 https://github.com/pmoulon/CMVS-PMVS
 http://francemapping.free.fr/Portfolio/Prog3D/CMVS.html
 https://github.com/qedsoftware/pmvs-gpu
+
+# MVE
+
+requires no cuda but is slower
+
