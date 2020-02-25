@@ -25,3 +25,26 @@ Note: using pre-compiled alicevision and qtplugins does work, but some features 
     plugin.py in meshroom\nodes\aliceVision (for the MR GUI)
     place the new software that is to be run by the node (.exe, .py or .bat) in aliceVision\bin (this is for the software package that is called via the MR GUI)
 
+
+
+Read the Meshroom _init_.py for details:
+
+Use 'MESHROOM_INSTALL_DIR' to simulate standalone configuration with a path to a Meshroom installation folder.
+
+    # Meshroom standalone structure
+
+    - Meshroom/
+       - aliceVision/
+           - bin/    # runtime bundled binaries (windows: exe + libs, unix: executables)
+           - lib/    # runtime bundled libraries (unix: libs)
+           - share/  # resource files
+               - aliceVision/
+                   - COPYING.md         # AliceVision COPYING file
+                   - cameraSensors.db   # sensor database
+                   - vlfeat_K80L3.tree  # voctree file
+       - lib/      # Python lib folder
+       - qtPlugins/
+       Meshroom    # main executable
+       COPYING.md  # Meshroom COPYING file
+    """
+
