@@ -1,6 +1,7 @@
 # DevEnv setup for Meshroom
 
-- download the Meshroom repository zip from https://github.com/alicevision/meshroom/
+- download the Meshroom source code from https://github.com/alicevision/meshroom/releases
+(https://github.com/alicevision/meshroom/ is up to date but requires the latest alicevision dev build)
 
 - install requirements: (cli-> navigate in meshroom-develop folder) ´´pip install -r requirements.txt´´
 (pyside2 may cause some problems on windows!  pyside2 is not yet compatible with Python 2.8)
