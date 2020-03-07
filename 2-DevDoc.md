@@ -12,7 +12,7 @@ Here are the basics on how to implement new nodes:
      commandLine = 'aliceVision_exportMVE2 {allParams}' 
 ```
 
-Runs aliceVision_exportMVE2.exe with all parameters. {allParams} is only supported by alicevision plugins.
+Runs aliceVision_exportMVE2.exe with all parameters. {allParams} is supported by native alicevision plugins (loads all parameters with --param).
 
 For external programs cli parameters need to be adjusted ([example](https://github.com/natowi/meshroom_external_plugins/blob/master/ImageMasking.py)):
 
