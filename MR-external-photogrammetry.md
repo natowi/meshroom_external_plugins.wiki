@@ -37,7 +37,8 @@ Note: I could not get this to work.
 
 # opensfm
 
-OpenSfM is a Structure from Motion library written in Python
+OpenSfM is a Structure from Motion library written in Python (no cuda)
 https://github.com/mapillary/OpenSfM
 https://www.opensfm.org/docs/using.html 
+https://www.opensfm.org/docs/building.html
 
