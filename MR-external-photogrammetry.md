@@ -34,3 +34,10 @@ https://github.com/qedsoftware/pmvs-gpu (with cuda support, tested with ubuntu o
 
 Note: I could not get this to work.
 
+
+# opensfm
+
+OpenSfM is a Structure from Motion library written in Python
+https://github.com/mapillary/OpenSfM
+https://www.opensfm.org/docs/using.html 
+
