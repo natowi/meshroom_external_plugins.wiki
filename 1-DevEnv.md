@@ -3,7 +3,7 @@
 - download the Meshroom repository zip from https://github.com/alicevision/meshroom/
 
 - install requirements: (cli-> navigate in meshroom-develop folder) ´´pip install -r requirements.txt´´
-(pyside2 may cause some problems on windows! Python 2.8 is not yet compatible with pyside2)
+(pyside2 may cause some problems on windows!  pyside2 is not yet compatible with Python 2.8)
 
 - download the pre-compiled Meshroom zip from https://github.com/alicevision/meshroom/releases
 
