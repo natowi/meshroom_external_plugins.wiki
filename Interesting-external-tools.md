@@ -69,4 +69,7 @@ For large scale reconstruction
 
 https://github.com/AIBluefisher/EGSfM
 
+# opensfm
+
+https://www.opensfm.org/docs/using.html 
 
