@@ -97,3 +97,21 @@ qtPlugins-> imageformats and qml
 imageformats->QtOIIOPlugin
 
 qml->AlembicEntity and DepthMapEntity
+
+    # Meshroom standalone structure
+
+    - Meshroom/
+       - aliceVision/
+           - bin/    # runtime bundled binaries (windows: exe + libs, unix: executables)
+           - lib/    # runtime bundled libraries (unix: libs)
+           - share/  # resource files
+               - aliceVision/
+                   - COPYING.md         # AliceVision COPYING file
+                   - cameraSensors.db   # sensor database
+                   - vlfeat_K80L3.tree  # voctree file
+       - lib/      # Python lib folder
+       - qtPlugins/
+       Meshroom    # main executable
+       COPYING.md  # Meshroom COPYING file
+    """
+
