@@ -13,6 +13,8 @@ https://github.com/natowi/meshroom_external_plugins/blob/master/MeshFix.py
 
 http://stanford.edu/~jingweih/papers/quadriflow/
 
+https://github.com/hjwdzh/QuadriFlow
+
 # Simplify (Fast-Quadric-Mesh-Simplification) 
 
 https://github.com/sp4cerat/Fast-Quadric-Mesh-Simplification
