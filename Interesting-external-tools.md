@@ -75,3 +75,8 @@ https://www.graphics.rwth-aachen.de/media/papers/eg2012_tutorial_meshrepair_021.
 http://www.meshrepair.org/
 
 https://www.opencascade.com/doc/occt-7.0.0/overview/html/occt_user_guides__shape_healing.html
+
+https://www.cotangent.io/mesh-repair
+https://www.cotangent.io/download (Free beta, limited time)
+
+https://github.com/gradientspace/geometry3Sharp
