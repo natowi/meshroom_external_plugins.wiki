@@ -69,7 +69,7 @@ For large scale reconstruction
 
 https://github.com/AIBluefisher/EGSfM
 
----
+---Other tools
 
 https://www.graphics.rwth-aachen.de/media/papers/eg2012_tutorial_meshrepair_021.pdf
 http://www.meshrepair.org/
