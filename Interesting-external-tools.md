@@ -74,3 +74,4 @@ https://github.com/AIBluefisher/EGSfM
 https://www.graphics.rwth-aachen.de/media/papers/eg2012_tutorial_meshrepair_021.pdf
 http://www.meshrepair.org/
 
+https://www.opencascade.com/doc/occt-7.0.0/overview/html/occt_user_guides__shape_healing.html
