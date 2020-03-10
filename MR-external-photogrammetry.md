@@ -42,3 +42,6 @@ https://github.com/mapillary/OpenSfM
 https://www.opensfm.org/docs/using.html 
 https://www.opensfm.org/docs/building.html
 
+# mavmap
+
+https://github.com/mavmap/mavmap
