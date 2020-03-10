@@ -51,3 +51,7 @@ https://github.com/mavmap/mavmap
 "Using a combination of points and lines has the potential to improve SfM for indoor-and urban environments, where distinctive feature-points are rare" https://pure.tugraz.at/ws/portalfiles/portal/2694275/hofer_gcpr15.pdf
 
 https://github.com/manhofer/Line3Dpp
+
+# line detection
+
+https://github.com/xiaohulugo/3DLineDetection
