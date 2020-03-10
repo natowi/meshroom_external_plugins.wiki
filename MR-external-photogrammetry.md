@@ -45,3 +45,9 @@ https://www.opensfm.org/docs/building.html
 # mavmap
 
 https://github.com/mavmap/mavmap
+
+# Line3Dpp
+
+"Using a combination of points and lines has the potential to improve SfM for indoor-and urban environments, where distinctive feature-points are rare" https://pure.tugraz.at/ws/portalfiles/portal/2694275/hofer_gcpr15.pdf
+
+https://github.com/manhofer/Line3Dpp
