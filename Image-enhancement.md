@@ -1,15 +1,15 @@
 
 # Haze removal
 
-https://github.com/YyzHarry/ImgSensingNet (python 3, 2019)
+https://github.com/YyzHarry/ImgSensingNet (python 3, 2019, MIT)
 
-https://github.com/samibinsami/A-Novel-Image-Dehazing-and-Assessment-Method (python, 2019)
+https://github.com/samibinsami/A-Novel-Image-Dehazing-and-Assessment-Method (python, 2019, MIT)
 
-https://github.com/rabauke/haze_removal (python, 2010/2019)
+https://github.com/rabauke/haze_removal (python, 2010/2019, attributions)
 
-https://github.com/rzwm/IBEABFHR (c++, 2018)
+https://github.com/rzwm/IBEABFHR (c++, 2018, MIT)
 
-https://github.com/rexledesma/Haze-Removal (python 3, 2018)
+https://github.com/rexledesma/Haze-Removal (python 3, 2018, nn)
 
 https://github.com/san-santra/dehaze_t_comparator (python 2, 2018)
 
