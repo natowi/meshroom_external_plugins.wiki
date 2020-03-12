@@ -17,11 +17,11 @@ https://github.com/kapslocker/hazeremoval (python, 2018)
 
 https://github.com/ZQPei/Haze_Removal_python (python, 2018)
 
-https://github.com/jwwandy/Single-Image-Haze-Removal (python, 2017)
+https://github.com/jwwandy/Single-Image-Haze-Removal (python, 2017)-
 
 https://github.com/ShadyZOZ/haze-removal (python, 2017)
 
-https://github.com/kindraywind/SingleImageHazeRemover (python 2, 2017)-
+https://github.com/kindraywind/SingleImageHazeRemover (python 2, 2017)
 
 https://github.com/mshr-h/Image_Dehazing (C/C++, 2016)
 
