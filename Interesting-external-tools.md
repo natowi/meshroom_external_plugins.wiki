@@ -84,3 +84,5 @@ https://www.cotangent.io/mesh-repair
 https://www.cotangent.io/download (Free beta, limited time)
 
 https://github.com/gradientspace/geometry3Sharp
+
+https://github.com/hjwdzh/Manifold
