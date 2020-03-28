@@ -73,6 +73,9 @@ For large scale reconstruction
 
 https://github.com/AIBluefisher/EGSfM
 
+# ffmpeg
+video to image sequence
+
 ---Other tools
 
 https://www.graphics.rwth-aachen.de/media/papers/eg2012_tutorial_meshrepair_021.pdf
