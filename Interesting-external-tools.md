@@ -76,6 +76,10 @@ https://github.com/AIBluefisher/EGSfM
 # ffmpeg
 video to image sequence
 
+# glTF
+https://github.com/pissang/clay-viewer#converter
+https://github.com/alicevision/AliceVision/issues/685
+
 ---Other tools
 
 https://www.graphics.rwth-aachen.de/media/papers/eg2012_tutorial_meshrepair_021.pdf
