@@ -80,6 +80,11 @@ video to image sequence
 https://github.com/pissang/clay-viewer#converter
 https://github.com/alicevision/AliceVision/issues/685
 
+# OnlineSurfaceReconstruction
+https://github.com/NSchertler/OnlineSurfaceReconstruction
+http://rgl.epfl.ch/publications/Schertler2017Field
+https://dl.acm.org/doi/10.1145/3072959.3073635
+
 ---Other tools
 
 https://www.graphics.rwth-aachen.de/media/papers/eg2012_tutorial_meshrepair_021.pdf
