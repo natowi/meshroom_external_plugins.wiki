@@ -98,3 +98,7 @@ https://www.cotangent.io/download (Free beta, limited time)
 https://github.com/gradientspace/geometry3Sharp
 
 https://github.com/hjwdzh/Manifold
+
+
+# ObstructionRemoval
+https://github.com/alex04072000/ObstructionRemoval
