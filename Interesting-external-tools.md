@@ -4,8 +4,12 @@ https://github.com/natowi/meshroom_external_plugins/projects/1
 
 https://github.com/hjwdzh/Manifold
 
-#CloudCompare
+# CloudCompare
 https://www.cloudcompare.org/doc/wiki/index.php?title=Command_line_mode
+
+# Lastools
+
+https://rapidlasso.com/lastools/
 
 # MeshFix
 
