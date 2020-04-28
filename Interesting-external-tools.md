@@ -4,6 +4,9 @@ https://github.com/natowi/meshroom_external_plugins/projects/1
 
 https://github.com/hjwdzh/Manifold
 
+#CloudCompare
+https://www.cloudcompare.org/doc/wiki/index.php?title=Command_line_mode
+
 # MeshFix
 
 Converts a raw digitized polygon mesh to a clean mesh where all the occurrences of a specific set of "defects" are corrected. Holes, self-intersections, degenerate and non-manifold elements are all replaced with valid configurations.
