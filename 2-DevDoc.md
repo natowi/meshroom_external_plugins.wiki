@@ -32,6 +32,8 @@ Here is a good examples for pure python nodes: https://github.com/alicevision/me
 
 (https://github.com/alicevision/meshroom/blob/develop/meshroom/nodes/aliceVision/CameraInit.py)
 
+Additional packages can be copied into the 'lib' folder ('<your-location>/meshroom-2019.2.0/lib')
+
 **GUI elements**
 
 References on different supported GUI elements for nodes [can be found here](https://github.com/alicevision/meshroom/tree/develop/meshroom/nodes/aliceVision)
