@@ -4,6 +4,13 @@ https://github.com/natowi/meshroom_external_plugins/projects/1
 
 https://github.com/hjwdzh/Manifold
 
+# Open3D
+http://www.open3d.org/
+https://github.com/intel-isl/Open3D
+https://jurajtomori.wordpress.com/2019/05/09/houdini-2-open3d-first-tests/
+https://github.com/jtomori/houdini2open3d
+
+
 # CloudCompare
 https://www.cloudcompare.org/doc/wiki/index.php?title=Command_line_mode
 
