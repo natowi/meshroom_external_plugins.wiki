@@ -4,7 +4,7 @@
 (https://github.com/alicevision/meshroom/ is up to date but requires the latest alicevision dev build)
 
 - install requirements: (cli-> navigate in meshroom-develop folder) ´´pip install -r requirements.txt´´
-(pyside2 may cause some problems on windows!  pyside2 is not yet compatible with Python 3.8)
+(pyside2 may cause some problems on windows!  pyside2 is not yet compatible with Python 3.8 [Fixed](https://github.com/napari/napari/pull/878))
 
 - download the pre-compiled Meshroom zip from https://github.com/alicevision/meshroom/releases
 
