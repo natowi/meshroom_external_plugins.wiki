@@ -173,6 +173,7 @@ desc.ListAttribute(
 
 **Implementation notes:**
  It is easy to write a node for an existing cli tool, but if you want to  contribute your node to the main Meshroom repository, a native Meshroom  implementations is required. They can be pure python nodes *or*  c++ implementations on the alicevision side with python cli nodes for  Meshroom. This is to ensure multi platform compatibility and reduce  dependencies on third parties.  Licenses should be compatible with MPL2.
+Another acceptable implementation for external tools would be to provide a "path to installation" field to link the external tool from within the node.
 
 # About
 
