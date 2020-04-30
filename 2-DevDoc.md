@@ -34,6 +34,8 @@ Here is a good examples for pure python nodes: https://github.com/alicevision/me
 
 Additional packages can be copied into the 'lib' folder ('<your-location>/meshroom-2019.2.0/lib')
 
+Good reference: https://github.com/natowi/meshroom_external_plugins/issues/2
+
 **GUI elements**
 
 References on different supported GUI elements for nodes [can be found here](https://github.com/alicevision/meshroom/tree/develop/meshroom/nodes/aliceVision)
