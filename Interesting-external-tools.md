@@ -41,8 +41,10 @@ https://github.com/natowi/meshroom_external_plugins/blob/master/SimplifyMeshFast
 
 https://github.com/GeometryCollective/boundary-first-flattening
 
-# UVAtlas
+# UVAtlas ⭐ 
 https://github.com/Microsoft/UVAtlas
+
+https://github.com/Microsoft/UVAtlas/wiki/UVAtlasTool
 
 # SSMVtex
 
