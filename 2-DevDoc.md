@@ -130,6 +130,11 @@ desc.FloatParam(
 
 **GroupAttribute**
 
+- A macro Attribute composed of several Attributes
+- :param groupDesc: the description of the Attributes composing this group
+- GroupAttribute only supports dict input values (param:{}, value:{}, type:{})
+- Check that 'value' contains the exact same set of keys as GroupAttribute's group description and that every child value match corresponding child attribute description.
+
 ```
 desc.GroupAttribute(
             name="multiBandNbContrib",
@@ -147,6 +152,9 @@ desc.GroupAttribute(
 
 **ListAttribute**
 
+- A list of Attributes
+- :param elementDesc: the Attribute description of elements to store in that list
+- ListAttribute only supports list/tuple input values (param:{}, value:{}, type:{})
 ```
         desc.ListAttribute(
             elementDesc=desc.File(
@@ -184,6 +192,10 @@ desc.ListAttribute(
 
 **DynamicNodeSize**
 
+- DynamicNodeSize expresses a dependency to an input attribute to define the size of a Node in terms of individual tasks for parallelization.
+- If the attribute is a link to another node, Node's size will be the same as this connected node.
+- If the attribute is a ListAttribute, Node's size will be the size of this list.
+
 ` size = desc.DynamicNodeSize('inputFiles')`
 `     inputs = [`
 `         desc.ListAttribute(`
@@ -199,6 +211,14 @@ desc.ListAttribute(
 `             description="Input Files to publish.",`
 `             group="",`
 `         ),`
+
+**MultiDynamicNodeSize**
+
+MultiDynamicNodeSize expresses dependencies to multiple input attributes to
+    define the size of a node in terms of individual tasks for parallelization.
+    Works as DynamicNodeSize and sum the sizes of each dependency.
+
+**StaticNodeSize**
 
 
 
