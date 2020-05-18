@@ -163,6 +163,16 @@ desc.GroupAttribute(
 ```
 
 ```
+Viewpoint = [
+    desc.IntParam(name="viewId", label="Id", description="Image UID", value=-1, uid=[0], range=None),
+    desc.IntParam(name="poseId", label="Pose Id", description="Pose Id", value=-1, uid=[0], range=None),
+    desc.File(name="path", label="Image Path", description="Image Filepath", value="", uid=[0]),
+    desc.IntParam(name="intrinsicId", label="Intrinsic", description="Internal Camera Parameters", value=-1, uid=[0], range=None),
+    desc.IntParam(name="rigId", label="Rig", description="Rig Parameters", value=-1, uid=[0], range=None),
+    desc.IntParam(name="subPoseId", label="Rig Sub-Pose", description="Rig Sub-Pose Parameters", value=-1, uid=[0], range=None),
+    desc.StringParam(name="metadata", label="Image Metadata", description="", value="", uid=[], advanced=True),
+]
+
 desc.ListAttribute(
             name="viewpoints",
             elementDesc=desc.GroupAttribute(name="viewpoint", label="Viewpoint", description="", groupDesc=Viewpoint),
