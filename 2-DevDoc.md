@@ -220,6 +220,7 @@ MultiDynamicNodeSize expresses dependencies to multiple input attributes to
 
 **StaticNodeSize**
 
+    StaticNodeSize expresses a static Node size in terms of individual tasks for parallelization.
 
 
 **Implementation notes:**
@@ -237,7 +238,8 @@ Alicevision is written in C++ and derived from OpenMVG in 2016.
 Many OpenMVG features are not (yet) available in Alicevision/Meshroom.
 
 
-
+# details
+https://github.com/alicevision/meshroom/blob/develop/meshroom/core/desc.py
 
 # todo
 
