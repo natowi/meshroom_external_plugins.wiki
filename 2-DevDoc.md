@@ -30,11 +30,21 @@ It is possible to implement new nodes in python without running an external prog
 Here is a good examples for pure python nodes: https://github.com/alicevision/meshroom/blob/develop/meshroom/nodes/aliceVision/SketchfabUpload.py
  and https://github.com/alicevision/meshroom/pull/641/files (import modules)
 
-(https://github.com/alicevision/meshroom/blob/develop/meshroom/nodes/aliceVision/CameraInit.py)
-
 Additional packages can be copied into the 'lib' folder ('<your-location>/meshroom-2019.2.0/lib')
 
 Good reference: https://github.com/natowi/meshroom_external_plugins/issues/2
+
+```
+class Publish(desc.Node):
+```
+
+https://github.com/alicevision/meshroom/blob/develop/meshroom/nodes/aliceVision/Publish.py
+
+https://github.com/alicevision/meshroom/blob/develop/meshroom/nodes/aliceVision/SketchfabUpload.py
+
+(Has also some interesting code: https://github.com/alicevision/meshroom/blob/develop/meshroom/nodes/aliceVision/CameraInit.py)
+
+
 
 **GUI elements**
 
@@ -262,6 +272,6 @@ https://github.com/alicevision/meshroom/blob/develop/meshroom/core/desc.py
 
 https://github.com/alicevision/meshroom/tree/develop/tests
 
-
+https://github.com/alicevision/meshroom/blob/develop/tests/test_invalidation.py
 
 
