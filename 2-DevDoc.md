@@ -74,10 +74,12 @@ desc.ChoiceParam(
 
 **String**
 
-        `desc.StringParam(`
-            `name='depthMapExp',`
-            `label='Depth Mask Expression',`
-            `description='''Depth Mask Expression, like "{inputFolder}/{stem}-depth.{ext}".''',`
+`desc.StringParam(`
+            `name='transformation',`
+            `label='Transformation',`
+            `description="Required only for 'transformation' and 'from_single_camera' methods:\n"`
+                        `" * transformation: Align [X,Y,Z] to +Y-axis, rotate around Y by R deg, scale by S; syntax: X,Y,Z;R;S\n"`
+                        `" * from_single_camera: Camera UID or image filename",`
             `value='',`
             `uid=[0],`
         `),`
