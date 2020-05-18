@@ -47,6 +47,8 @@ __version__ = "1.1" --> needs to be increased to avoid incompatibility issues
 
 **File**
 
+![desc file](https://user-images.githubusercontent.com/8138537/82202715-a1b1f480-9902-11ea-9b15-1c7214db27d2.JPG)
+
 ```
 desc.File(
             name='outputTextures',
@@ -59,6 +61,8 @@ desc.File(
 ```
 
 **DropDown**
+
+![desc ChoiceParam](https://user-images.githubusercontent.com/8138537/82202762-ac6c8980-9902-11ea-9633-4139bc96aef7.JPG)
 
 ```
 desc.ChoiceParam(
@@ -74,6 +78,8 @@ desc.ChoiceParam(
 
 **String**
 
+![desc StringParam](https://user-images.githubusercontent.com/8138537/82202745-a9719900-9902-11ea-8997-65690f6bc14d.JPG)
+
 ```
 `desc.StringParam(`
             `name='transformation',`
@@ -88,6 +94,8 @@ desc.ChoiceParam(
 
 **Checkbox** (Boolean)
 
+![desc BoolParam](https://user-images.githubusercontent.com/8138537/82202757-abd3f300-9902-11ea-9947-b410951e8883.JPG)
+
 ```
 desc.BoolParam(
             name='fillHoles',
@@ -99,6 +107,8 @@ desc.BoolParam(
 ```
 
 **RangeSlider** (Integer)
+
+![desc IntParam](https://user-images.githubusercontent.com/8138537/82202731-a676a880-9902-11ea-8f6a-109ac4a56051.JPG)
 
 advanced=True, --> hide option by default, show only in advanced mode
 
@@ -116,6 +126,8 @@ desc.IntParam(
 
 **RangeSlider** (Float)
 
+![desc FloatParam](https://user-images.githubusercontent.com/8138537/82202719-a37bb800-9902-11ea-9f6a-28dd9c9a1e7a.JPG)
+
 ```
 desc.FloatParam(
             name='bestScoreThreshold',
@@ -129,6 +141,8 @@ desc.FloatParam(
 ```
 
 **GroupAttribute**
+
+![desc GroupAttribute](https://user-images.githubusercontent.com/8138537/82202724-a4144e80-9902-11ea-9f7d-a94db5183be2.JPG)
 
 - A macro Attribute composed of several Attributes
 - :param groupDesc: the description of the Attributes composing this group
@@ -152,6 +166,8 @@ desc.GroupAttribute(
 
 **ListAttribute**
 
+![desc ListAttribute](https://user-images.githubusercontent.com/8138537/82202737-a7a7d580-9902-11ea-9cec-acfc122275b5.JPG)
+
 - A list of Attributes
 - :param elementDesc: the Attribute description of elements to store in that list
 - ListAttribute only supports list/tuple input values (param:{}, value:{}, type:{})
@@ -169,6 +185,7 @@ desc.GroupAttribute(
             description="Folder(s) containing the extracted features and descriptors."
         ),
 ```
+![desc ListAttribute-2](https://user-images.githubusercontent.com/8138537/82202743-a8d90280-9902-11ea-8ba8-a19f36178bf1.JPG)
 
 ```
 Viewpoint = [
