@@ -74,6 +74,7 @@ desc.ChoiceParam(
 
 **String**
 
+```
 `desc.StringParam(`
             `name='transformation',`
             `label='Transformation',`
@@ -83,6 +84,7 @@ desc.ChoiceParam(
             `value='',`
             `uid=[0],`
         `),`
+```
 
 **Checkbox** (Boolean)
 
@@ -144,6 +146,21 @@ desc.GroupAttribute(
 ```
 
 **ListAttribute**
+
+```
+        desc.ListAttribute(
+            elementDesc=desc.File(
+                name="featuresFolder",
+                label="Features Folder",
+                description="",
+                value="",
+                uid=[0],
+            ),
+            name="featuresFolders",
+            label="Features Folders",
+            description="Folder(s) containing the extracted features and descriptors."
+        ),
+```
 
 ```
 desc.ListAttribute(
