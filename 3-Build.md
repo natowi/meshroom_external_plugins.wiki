@@ -9,6 +9,8 @@ Note: pyside2 on windows might cause problems some times (depending on version a
 
 Requires vcpkg and Visual Studio 2017 (run x64 Native Tools Command Prompt for VS 2017)
 
+install all vcpkg packages as described in the readme
+
 (WIP)
 
 cd [PATH-TO-FOLDER]
