@@ -8,6 +8,7 @@ Note: pyside2 on windows might cause problems some times (depending on version a
 # Alicevision
 
 Requires vcpkg and Visual Studio 2017 (run x64 Native Tools Command Prompt for VS 2017)
+Use the English language version only! 
 
 install all vcpkg packages as described in the readme
 
