@@ -45,23 +45,23 @@ Python should be set up properly (added to system PATH)
 
 Clone meshroom to a local directory using git or by downloading a clone from github (extract zip to C:\meshroom)
 
-start cmd
+_start cli_
 
 git clone https://github.com/alicevision/meshroom.git C:\meshroom
 
-navigate to extracted folder
+_navigate to extracted folder_
 
 cd C:\meshroom
 
-set python PATH
+_set python PATH:_
 
 set PATH=%PYTHON%;%PYTHON%\Scripts;%PATH%
 
-Install dependencies
+_Install dependencies_
 
 pip install -r requirements.txt -r dev_requirements.txt --timeout 45
 
-Build Meshroom UI
+_Build Meshroom UI_
 
 python setup.py build
 
