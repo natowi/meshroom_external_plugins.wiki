@@ -20,3 +20,8 @@ print ("downloading")
 filename, headers = urllib.request.urlretrieve(url, filename="lib\meshroom\nodes\aliceVision")
 
 print ("download complete!")
+
+
+Could be similar to Blender Plugin Manager:
+
+![plugins](https://user-images.githubusercontent.com/8138537/83953423-9fc3bd00-a840-11ea-8fcf-5d3eb9b063a6.jpg)
