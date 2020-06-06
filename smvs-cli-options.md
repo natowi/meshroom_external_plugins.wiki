@@ -1,4 +1,5 @@
 **Shading aware Multi-View Stereo**
+https://github.com/flanggut/smvs
 
 ````
 Usage: smvsrecon [ OPTS ] SCENE_DIR
