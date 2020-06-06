@@ -17,8 +17,8 @@ TODO
 
 mve denserecon -> https://github.com/natowi/meshroom_external_plugins/wiki/MVE2EXR -> MR Meshing
 
-mve 
-Shading-aware Multi-view Stereo
+Shading-aware Multi-view Stereo **does not require cuda**
+
 https://github.com/flanggut/smvs
 https://github.com/flanggut/smvs/issues/2
 https://github.com/flanggut/smvs/files/1473536/smvsrecon.zip
