@@ -2,6 +2,8 @@
 
 https://github.com/natowi/meshroom_external_plugins/projects/1
 
+# ManifoldPlus
+https://github.com/hjwdzh/ManifoldPlus
 https://github.com/hjwdzh/Manifold
 
 # Open3D
