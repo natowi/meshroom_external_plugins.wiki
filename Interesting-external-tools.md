@@ -17,6 +17,9 @@ has a good scene renderer that could replace mr default viewer
 # CloudCompare
 https://www.cloudcompare.org/doc/wiki/index.php?title=Command_line_mode
 
+# cgal
+CGAL's jet_estimate_normals to compute point normals
+
 # Lastools
 
 https://rapidlasso.com/lastools/
