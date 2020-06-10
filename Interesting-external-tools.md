@@ -10,6 +10,9 @@ https://github.com/intel-isl/Open3D
 https://jurajtomori.wordpress.com/2019/05/09/houdini-2-open3d-first-tests/
 https://github.com/jtomori/houdini2open3d
 
+gui available soon
+has a good scene renderer that could replace mr default viewer
+
 
 # CloudCompare
 https://www.cloudcompare.org/doc/wiki/index.php?title=Command_line_mode
