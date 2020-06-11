@@ -6,6 +6,11 @@ https://github.com/natowi/meshroom_external_plugins/projects/1
 https://github.com/hjwdzh/ManifoldPlus
 https://github.com/hjwdzh/Manifold
 
+# draco
+
+https://github.com/google/draco
+MR nodes by TigerVsT
+
 # Open3D
 http://www.open3d.org/
 https://github.com/intel-isl/Open3D
