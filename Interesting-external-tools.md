@@ -128,6 +128,9 @@ https://github.com/gradientspace/geometry3Sharp
 
 https://github.com/hjwdzh/Manifold
 
+https://github.com/andresax/Manifold-Reconstructor
+
+https://github.com/abignoli/EdgeGraph3D
 
 # ObstructionRemoval
 https://github.com/alex04072000/ObstructionRemoval
