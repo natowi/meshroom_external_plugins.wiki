@@ -14,7 +14,7 @@ install all vcpkg packages as described in the readme
 
 (WIP)
 
-cd [PATH-TO-FOLDER]
+´´´´cd [PATH-TO-FOLDER]
 
 git clone --recursive https://github.com/alicevision/aliceVision.git
 
@@ -27,6 +27,7 @@ cd build
 set VCPKG_ROOT=C:\vcpkg
 
 cmake .. -DCMAKE_TOOLCHAIN_FILE=%VCPKG_ROOT%\scripts\buildsystems\vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-windows -G "Visual Studio 15 2017" -A x64 -T host=x64
+´´´´
 
 DO NOT RENAME THE FOLDER OR CHANGE THE FOLDER PATH BEFORE BUILDING! (ABSOLUTE FILE PATHS ARE STORED!)
 
