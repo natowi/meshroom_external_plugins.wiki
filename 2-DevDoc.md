@@ -19,6 +19,8 @@ Runs aliceVision_exportMVE2.exe with all parameters. {allParams} is supported by
 
 For external programs cli parameters need to be adjusted ([example](https://github.com/natowi/meshroom_external_plugins/blob/master/ImageMasking.py)):
 
+Using Mogrify (ImageMagick)
+
 ```
 class ImageMasking(desc.CommandLineNode):
     commandLine = 'mogrify -format png -path {outputValue} -type Grayscale -negate -fill black -fuzz {fuzzValue}% +opaque "#ffffff" -blur {radiusValue}x{sigmaValue} -type Bilevel -depth 1 {inputValue}/*jpg'
