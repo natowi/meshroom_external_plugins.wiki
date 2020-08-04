@@ -6,7 +6,8 @@ Another acceptable implementation for external tools would be to provide a "path
 
 Here are the basics on how to implement new nodes:
 
-1. **CommandLineNodes**: nodes run external cli programs - this is how most Meshroom nodes work.
+1. **CommandLineNodes**: nodes run external cli programs - this is how most Meshroom nodes work.(exe files are placed in Meshroom-2019.2.0\aliceVision\bin)
+
     [Simple example](https://github.com/natowi/meshroom_external_plugins)
 
 ```
