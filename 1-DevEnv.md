@@ -6,8 +6,6 @@
 - install requirements: (cli-> navigate in meshroom-develop folder) ´´pip install -r requirements.txt´´
 (pyside2 may cause some problems on windows!  pyside2 is not yet compatible with Python 3.8 [Fixed](https://github.com/napari/napari/pull/878))
 
-- download the pre-compiled Meshroom zip from https://github.com/alicevision/meshroom/releases
-
 - paste the pre-compiled _aliceVision_ and _qtPlugins_ folders and the provided [Meshroom.bat](https://github.com/natowi/meshroom_external_plugins/blob/master/Meshroom.bat) in the Meshroom folder and use Meshroom.bat (or cli) to start the meshroom gui (*or use your own compiled versions)
 Note: using pre-compiled alicevision and qtplugins does work, but some features might be missing compared to building from source
 
