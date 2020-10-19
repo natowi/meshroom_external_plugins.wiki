@@ -144,5 +144,7 @@ https://github.com/valette/ACVD
 
 https://github.com/ProjSEED/lodToolkit/releases/
 
+(*) https://medium.com/@alibugra/extract-frames-as-an-image-from-video-files-using-ffmpeg-65b52d3d97db
+
 # ObstructionRemoval
 https://github.com/alex04072000/ObstructionRemoval
