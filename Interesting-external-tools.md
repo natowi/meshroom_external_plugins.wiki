@@ -120,6 +120,8 @@ https://dl.acm.org/doi/10.1145/3072959.3073635
 
 ---Other tools
 
+https://github.com/cvg/Hierarchical-Localization
+
 https://www.graphics.rwth-aachen.de/media/papers/eg2012_tutorial_meshrepair_021.pdf
 http://www.meshrepair.org/
 
@@ -137,6 +139,8 @@ https://github.com/andresax/Manifold-Reconstructor
 https://github.com/abignoli/EdgeGraph3D
 
 https://gdal.org/programs/index.html#
+
+https://github.com/ProjSEED/lodToolkit/releases/
 
 # ObstructionRemoval
 https://github.com/alex04072000/ObstructionRemoval
