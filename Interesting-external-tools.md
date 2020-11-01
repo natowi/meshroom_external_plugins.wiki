@@ -148,3 +148,5 @@ https://github.com/ProjSEED/lodToolkit/releases/
 
 # ObstructionRemoval
 https://github.com/alex04072000/ObstructionRemoval
+
+https://exoside.com/quadremesher/quadremesher-download/ reasonable priced remesher
