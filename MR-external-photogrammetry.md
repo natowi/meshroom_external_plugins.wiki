@@ -17,12 +17,15 @@ TODO
 
 mve denserecon -> https://github.com/natowi/meshroom_external_plugins/wiki/MVE2EXR -> MR Meshing
 
+Windows binaries https://www.gcc.tu-darmstadt.de/media/gcc/code/mve-20160517-win64.zip
+
 Shading-aware Multi-view Stereo **does not require cuda**
 
 https://github.com/flanggut/smvs
 https://github.com/flanggut/smvs/issues/2
 https://github.com/flanggut/smvs/files/1473536/smvsrecon.zip
 "This project is intended as an alternative multi-view stereo step and replaces the dmrecon and scene2pset applications with the smvsrecon"
+
 
 
 # PMVS [experimental]
