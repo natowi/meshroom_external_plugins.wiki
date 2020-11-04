@@ -15,6 +15,9 @@ The type corresponds to the mve::ImageType enum.
 
 Then the binary image data follows.
 
+---
+
+https://github.com/simonfuhrmann/mve/issues/482
 
 ---
 
