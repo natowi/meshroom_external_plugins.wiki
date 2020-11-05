@@ -2,6 +2,8 @@
 
 https://github.com/natowi/meshroom_external_plugins/projects/1
 
+https://github.com/viscenter/sfm-utils#export-to-alicevisionmeshroom
+
 # https://pdal.io/
 
 PDAL is a python library to process point cloud. It has an extensive library of algorithms available, and here we wrapped a general method to filter and extract Digital Elevation Models (DEMs) from the point clouds -> https://github.com/ArcticSnow/photo4D
