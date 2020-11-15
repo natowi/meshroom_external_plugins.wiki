@@ -99,6 +99,10 @@ http://www.mmgtools.org/
 http://www.mmgtools.org/mmg-remesher-try-mmg/mmg-remesher-options
 https://github.com/MmgTools/mmg
 
+requires .mesh .msh or .vtk, .vtp and .vtu format input
+
+can be combined with https://pypi.org/project/meshio/ (tested)
+
 # Harry 
 Mesh compression algorithm
 
