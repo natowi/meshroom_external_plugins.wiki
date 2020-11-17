@@ -1,5 +1,7 @@
 # The following tools might be interesting to implement as Meshroom nodes
 
+pytorch for masking and depth estimation https://github.com/facebookresearch/pifuhd
+
 https://github.com/natowi/meshroom_external_plugins/projects/1
 
 https://github.com/viscenter/sfm-utils#export-to-alicevisionmeshroom
