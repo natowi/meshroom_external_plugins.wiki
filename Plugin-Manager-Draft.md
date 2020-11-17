@@ -7,19 +7,19 @@ Plugin Manager [draft]
 
 - host production ready plugins in a dedicated location
 
+**external plugins**
 
+_Python 3 draft (or use PySide2)_
 
-Python 3 draft (or use PySide2)
+`import urllib.request`
 
-import urllib.request
+`url = "https://raw.githubusercontent.com/natowi/meshroom_external_plugins/master/InstantMeshes.py"`
 
-url = "https://raw.githubusercontent.com/natowi/meshroom_external_plugins/master/InstantMeshes.py"
+`print ("downloading")`
 
-print ("downloading")
+`filename, headers = urllib.request.urlretrieve(url, filename="lib\meshroom\nodes\aliceVision")`
 
-filename, headers = urllib.request.urlretrieve(url, filename="lib\meshroom\nodes\aliceVision")
-
-print ("download complete!")
+`print ("download complete!")`
 
 
 Could be similar to Blender Plugin Manager:
