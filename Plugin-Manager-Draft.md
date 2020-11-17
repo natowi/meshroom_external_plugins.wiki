@@ -5,8 +5,7 @@ Plugin Manager [draft]
 - download python node to MR folder and external software or provide path to existing installation
 - New GUI menu entry "Plugins"
 
-- host production ready plugins in a dedicated location
-
+- host production ready plugins in a dedicated location (github)
 **external plugins**
 
 _Python 3 draft (or use PySide2)_
