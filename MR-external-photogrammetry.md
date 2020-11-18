@@ -26,7 +26,7 @@ https://github.com/flanggut/smvs/issues/2
 https://github.com/flanggut/smvs/files/1473536/smvsrecon.zip
 "This project is intended as an alternative multi-view stereo step and replaces the dmrecon and scene2pset applications with the smvsrecon"
 
-
+https://peterfalkingham.com/2016/10/29/photogrammetry-testing-7-smvs-mve/
 
 # PMVS [experimental]
 
