@@ -8,6 +8,8 @@ openMVG_main_openMVG2Colmap
 
 openMVG_main_openMVG2openMVS
 
+https://openmvg.readthedocs.io/en/latest/software/MVS/MVE/#export-to-mvs-texturing
+
 
 # MVE
 
