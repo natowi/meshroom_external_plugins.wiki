@@ -25,3 +25,11 @@ _Python 3 draft (or use PySide2)_
 Could be similar to Blender Plugin Manager:
 
 ![plugins](https://user-images.githubusercontent.com/8138537/83953423-9fc3bd00-a840-11ea-8fcf-5d3eb9b063a6.jpg)
+
+
+# Create external nodes Helper/Configurator
+
+provide a GUI for creating nodes based on simple cli tools with known parameters
+- define tool path
+- define parameters and associate field types from gui
+- generate python node
