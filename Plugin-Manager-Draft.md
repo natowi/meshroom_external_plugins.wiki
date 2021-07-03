@@ -20,6 +20,7 @@ use cfg file to store paths for later use
 `print data.var3`
 `...`
 
+https://stackoverflow.com/questions/924700/best-way-to-retrieve-variable-values-from-a-text-file
 
 
 Plugin Manager [draft]
