@@ -1,6 +1,6 @@
 use cfg file to store paths for later use
 
-`// plugins.cfg` -> save in MR dir (MESHROOM_INSTALL_DIR) as defined in meshroom/meshroom/__init__.py
+`// plugins.cfg` -> save in MR dir (MESHROOM_INSTALL_DIR) as defined in meshroom/meshroom/__init__.py -> value=os.environ.get('ALICEVISION_SENSOR_DB', ''),`
 `InstantMeshesPath = 'c:\path\to\exe'`
 `var2 = 'c:\path\to\exe'`
 `//...`
