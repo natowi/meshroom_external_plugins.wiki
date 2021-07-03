@@ -1,3 +1,27 @@
+use cfg file to store paths for later use
+
+`// plugins.cfg` -> save in MR dir
+`InstantMeshesPath = 'c:\path\to\exe'`
+`var2 = 'c:\path\to\exe'`
+`//...`
+
+`// In your script file`
+`def getVarFromFile(filename):`
+    `import imp`
+    `f = open(filename)`
+    `global data`
+    `data = imp.load_source('data', '', f)`
+    `f.close()`
+
+`# path to "config" file`
+`getVarFromFile('c:/plugins.cfg')`
+`print data.var1`
+`print data.var2`
+`print data.var3`
+`...`
+
+
+
 Plugin Manager [draft]
 
 - Manager for external plugins (CLI and GUI) (install/remove)
