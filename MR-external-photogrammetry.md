@@ -46,6 +46,8 @@ https://github.com/qedsoftware/pmvs-gpu (with cuda support, tested with ubuntu o
 
 Note: I could not get this to work.
 
+# Regard3D
+^^
 
 # opensfm
 
