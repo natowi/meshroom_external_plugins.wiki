@@ -1,8 +1,8 @@
 # Implementing new nodes
 
 **Implementation notes:**
- It is easy to write a node for an existing cli tool, but if you want to  contribute your node to the main Meshroom repository, a native Meshroom  implementation is required. It can be a pure python node *or*  c++ implementation on the alicevision side with the corresponding python cli node for  Meshroom. This is to ensure multi platform compatibility and reduce  dependencies on third parties.  Licenses should be compatible with MPL2.
-Another acceptable implementation for external tools would be to provide a "path to installation" field to link the external tool from within the node.
+ It is easy to write a node for an existing cli tool, but if you want to  contribute your node to the main Meshroom repository, a native Meshroom  implementation is preferred. It can be a pure python node *or*  c++ implementation on the alicevision side with the corresponding python cli node for  Meshroom. This is to ensure multi platform compatibility and reduce  dependencies on third parties.  Licenses should be compatible with MPL2.
+Another acceptable implementation for external tools would be to provide a "path to installation" field to link the external tool from within the node.[example](https://github.com/alicevision/meshroom/pull/877)
 
 https://meshroom-manual.readthedocs.io/en/latest/feature-documentation/core/nodes.html
 
