@@ -2,6 +2,8 @@
 
 I started to draft some nodes to utilize the other libraries: https://github.com/natowi/meshroom_external_plugins/tree/master/draft
 It is far from complete, but it is something I work on from time to time.
+It is possible to use Meshroom as the frontend for other photogrammetry pipelines, writing the required nodes is not too difficult.
+The only tricky part is to handle the workdirectory vs the meshroom one node one folder structure and making sure the output format is compatible with the rest of the Meshroom pipeline.
 
 # OpenMVG and COLMAP
 
