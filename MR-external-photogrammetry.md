@@ -1,5 +1,8 @@
 ![12](https://user-images.githubusercontent.com/8138537/74589335-ac5ba580-5004-11ea-892a-c67fa0f45848.JPG)
 
+I started to draft some nodes to utilize the other libraries: https://github.com/natowi/meshroom_external_plugins/tree/master/draft
+It is far from complete, but it is something I work on from time to time.
+
 # OpenMVG and COLMAP
 
 Converters not implemented in Alicevision but available in openMVG:
