@@ -1,5 +1,8 @@
 # The following tools might be interesting to implement as Meshroom nodes
 
+https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan/
+https://github.com/xinntao/Real-ESRGAN/
+
 https://github.com/maggio-a/texture-defrag
 
 https://github.com/zeux/meshoptimizer
