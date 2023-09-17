@@ -2,6 +2,7 @@
 
 https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan/
 https://github.com/xinntao/Real-ESRGAN/
+https://github.com/nihui/realsr-ncnn-vulkan
 
 https://github.com/maggio-a/texture-defrag
 
